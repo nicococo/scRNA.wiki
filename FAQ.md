@@ -1,5 +1,11 @@
 ## Common Errors
 
+* ERROR: Intel MKL FATAL ERROR: Cannot load libmkl_avx.so or libmkl_def.so.
+
+If this error occurs and Anaconda open data science platform is used, then use 
+the *conda install mkl first*.
+
+
 * Number of common genes must not be 0!
 
 No gene id in the source data can be found in the target data.
